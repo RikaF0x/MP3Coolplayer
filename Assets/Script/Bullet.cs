@@ -7,6 +7,7 @@ public class Bullet : MonoBehaviour
     public float flip = 1;
     public AudioSource myaudio;
     [SerializeField] private Rigidbody2D myrigidbody;
+    
 
     private void Start()
     {
@@ -17,7 +18,7 @@ public class Bullet : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Enemy"))
         {
-            Destroy(collision.gameObject);
+            collision.gameObject.GetComponent<Enemy>().GetKilled();
         }
         if (myaudio != null)
         {

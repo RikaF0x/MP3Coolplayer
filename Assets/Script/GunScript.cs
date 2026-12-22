@@ -1,6 +1,7 @@
 using System;
 using Unity.Mathematics;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class GunScript : MonoBehaviour
 {
@@ -54,6 +55,7 @@ public class GunScript : MonoBehaviour
         if (HP <= 0)
         {
             Destroy(gameObject);
+            SceneManager.LoadScene(1);
         }
     }
 }

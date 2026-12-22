@@ -18,6 +18,8 @@ AudioMixerController:
   m_ExposedParameters:
   - guid: ea8467ec3e9becc47b532f38d826ea6e
     name: Master
+  - guid: aa7db61f7ba820744b6abd5f84cea2b0
+    name: Distortion
   m_AudioMixerGroupViews:
   - guids:
     - 795df296c682eb44ca0c004d8fe60f27
@@ -39,6 +41,7 @@ AudioMixerGroupController:
   m_Send: 00000000000000000000000000000000
   m_Effects:
   - {fileID: 24400004}
+  - {fileID: 8765647100140727477}
   m_UserColorIndex: 0
   m_Mute: 0
   m_Solo: 0
@@ -68,4 +71,21 @@ AudioMixerSnapshotController:
   m_SnapshotID: 8249fefd165bd3043bcd60d2a27ec16f
   m_FloatValues:
     ea8467ec3e9becc47b532f38d826ea6e: -0.08374829
+    aa7db61f7ba820744b6abd5f84cea2b0: 0
   m_TransitionOverrides: {}
+--- !u!244 &8765647100140727477
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: 26c8aaffe6a33a54996d68a12b0c15b3
+  m_EffectName: Distortion
+  m_MixLevel: b9ad22f8a3c0fd04fbde3c919a4091d7
+  m_Parameters:
+  - m_ParameterName: Level
+    m_GUID: aa7db61f7ba820744b6abd5f84cea2b0
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
